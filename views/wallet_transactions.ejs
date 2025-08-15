@@ -1,0 +1,112 @@
+<%- include('partials/header', {title: 'Wallet Transactions - Thee App'}) %>
+
+<div class="row">
+    <div class="col-12">
+        <h1 class="mb-4">
+            <i class="fas fa-wallet"></i> Wallet Transactions
+        </h1>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <i class="fas fa-plus"></i> Add New Transaction
+                </h5>
+            </div>
+            <div class="card-body">
+                <form action="/wallet/transactions" method="POST">
+                    <div class="mb-3">
+                        <label for="wallet_id" class="form-label">Wallet ID</label>
+                        <input type="number" class="form-control" id="wallet_id" name="wallet_id" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="type" class="form-label">Transaction Type</label>
+                        <select class="form-select" id="type" name="type" required>
+                            <option value="">Select Type</option>
+                            <option value="credit">Credit</option>
+                            <option value="debit">Debit</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="amount" class="form-label">Amount</label>
+                        <div class="input-group">
+                            <span class="input-group-text">$</span>
+                            <input type="number" class="form-control" id="amount" name="amount" step="0.01" min="0" required>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="description" class="form-label">Description</label>
+                        <textarea class="form-control" id="description" name="description" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-info">
+                        <i class="fas fa-plus"></i> Add Transaction
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <i class="fas fa-list"></i> All Transactions (<%= transactions.length %>)
+                </h5>
+            </div>
+            <div class="card-body">
+                <% if (transactions.length === 0) { %>
+                    <p class="text-muted">No transactions found.</p>
+                <% } else { %>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Wallet ID</th>
+                                    <th>Type</th>
+                                    <th>Amount</th>
+                                    <th>Description</th>
+                                    <th>Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <% transactions.forEach(transaction => { %>
+                                    <tr>
+                                        <td><%= transaction.id %></td>
+                                        <td><%= transaction.wallet_id %></td>
+                                        <td>
+                                            <% if (transaction.type === 'credit') { %>
+                                                <span class="badge bg-success">Credit</span>
+                                            <% } else { %>
+                                                <span class="badge bg-danger">Debit</span>
+                                            <% } %>
+                                        </td>
+                                        <td class="fw-bold <%= transaction.type === 'credit' ? 'text-success' : 'text-danger' %>">
+                                            $<%= transaction.amount.toLocaleString() %>
+                                        </td>
+                                        <td><%= transaction.description || 'No description' %></td>
+                                        <td><%= new Date(transaction.transaction_date).toLocaleDateString() %></td>
+                                        <td>
+                                            <button class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-edit"></i>
+                                            </button>
+                                            <button class="btn btn-sm btn-outline-danger">
+                                                <i class="fas fa-trash"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                <% }); %>
+                            </tbody>
+                        </table>
+                    </div>
+                <% } %>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include('partials/footer') %> 

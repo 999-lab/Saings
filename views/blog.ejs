@@ -1,0 +1,488 @@
+<%- include('partials/header', {title: 'Blog - Thee App'}) %>
+
+<!-- Blog Hero Section -->
+<div class="bg-gradient-primary text-white py-5 mb-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-12">
+                <h1 class="display-4 fw-bold mb-3">
+                    <i class="fas fa-blog"></i> Thee App Blog
+                </h1>
+                <p class="lead mb-4">
+                    Insights, tips, and stories about group management, financial literacy, and building stronger communities
+                </p>
+                <div class="d-flex justify-content-center gap-3">
+                    <button class="btn btn-light btn-lg" onclick="filterPosts('all')">
+                        <i class="fas fa-th"></i> All Posts
+                    </button>
+                    <button class="btn btn-outline-light btn-lg" onclick="filterPosts('management')">
+                        <i class="fas fa-users"></i> Group Management
+                    </button>
+                    <button class="btn btn-outline-light btn-lg" onclick="filterPosts('finance')">
+                        <i class="fas fa-money-bill-wave"></i> Finance
+                    </button>
+                    <button class="btn btn-outline-light btn-lg" onclick="filterPosts('tips')">
+                        <i class="fas fa-lightbulb"></i> Tips & Tricks
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Featured Post -->
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-12">
+            <div class="card border-0 shadow-lg">
+                <div class="row g-0">
+                    <div class="col-md-6">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1000&h=600&fit=crop" 
+                             class="img-fluid rounded-start h-100" style="object-fit: cover;" alt="Group Management">
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card-body p-5">
+                            <div class="mb-3">
+                                <span class="badge bg-primary me-2">Featured</span>
+                                <span class="badge bg-success">Group Management</span>
+                            </div>
+                            <h2 class="card-title display-6 fw-bold mb-3">
+                                The Ultimate Guide to Successful Group Management
+                            </h2>
+                            <p class="card-text lead mb-4">
+                                Discover proven strategies for managing group finances, building trust among members, and creating a sustainable savings culture that benefits everyone.
+                            </p>
+                            <div class="d-flex align-items-center mb-4">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" 
+                                     class="rounded-circle me-3" width="50" height="50" alt="Author">
+                                <div>
+                                    <h6 class="mb-0">Kevin Orieko</h6>
+                                    <small class="text-muted">Founder & CEO</small>
+                                </div>
+                                <small class="text-muted ms-auto">March 15, 2024</small>
+                            </div>
+                            <a href="/blog/ultimate-guide-group-management" class="btn btn-primary btn-lg">
+                                <i class="fas fa-arrow-right"></i> Read Full Article
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Blog Posts Grid -->
+<div class="container mb-5">
+    <div class="row g-4" id="blogPosts">
+        <!-- Post 1 -->
+        <div class="col-lg-4 col-md-6" data-category="finance">
+            <div class="card h-100 border-0 shadow-sm blog-card">
+                <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=1000&h=600&fit=crop" 
+                     class="card-img-top" alt="Financial Planning">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge bg-success">Finance</span>
+                    </div>
+                    <h5 class="card-title fw-bold mb-3">
+                        10 Essential Financial Planning Tips for Groups
+                    </h5>
+                    <p class="card-text text-muted">
+                        Learn how to create effective financial plans, set realistic goals, and track progress to ensure your group's financial success.
+                    </p>
+                    <div class="d-flex align-items-center">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" 
+                             class="rounded-circle me-2" width="30" height="30" alt="Author">
+                        <small class="text-muted">Benjamin Bahati</small>
+                        <small class="text-muted ms-auto">March 12, 2024</small>
+                    </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                    <a href="/blog/financial-planning-tips" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-arrow-right"></i> Read More
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="col-lg-4 col-md-6" data-category="management">
+            <div class="card h-100 border-0 shadow-sm blog-card">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1000&h=600&fit=crop" 
+                     class="card-img-top" alt="Team Collaboration">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge bg-primary">Management</span>
+                    </div>
+                    <h5 class="card-title fw-bold mb-3">
+                        Building Trust in Group Financial Management
+                    </h5>
+                    <p class="card-text text-muted">
+                        Discover the key principles of transparency, accountability, and communication that build lasting trust among group members.
+                    </p>
+                    <div class="d-flex align-items-center">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face" 
+                             class="rounded-circle me-2" width="30" height="30" alt="Author">
+                        <small class="text-muted">Dylan David</small>
+                        <small class="text-muted ms-auto">March 10, 2024</small>
+                    </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                    <a href="/blog/building-trust-group-management" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-arrow-right"></i> Read More
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="col-lg-4 col-md-6" data-category="tips">
+            <div class="card h-100 border-0 shadow-sm blog-card">
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=1000&h=600&fit=crop" 
+                     class="card-img-top" alt="Digital Tools">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge bg-warning">Tips & Tricks</span>
+                    </div>
+                    <h5 class="card-title fw-bold mb-3">
+                        Leveraging Technology for Better Group Management
+                    </h5>
+                    <p class="card-text text-muted">
+                        Explore how digital tools and platforms can streamline your group's operations and improve member engagement.
+                    </p>
+                    <div class="d-flex align-items-center">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face" 
+                             class="rounded-circle me-2" width="30" height="30" alt="Author">
+                        <small class="text-muted">Mitchell Ntabo</small>
+                        <small class="text-muted ms-auto">March 8, 2024</small>
+                    </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                    <a href="/blog/technology-group-management" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-arrow-right"></i> Read More
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post 4 -->
+        <div class="col-lg-4 col-md-6" data-category="finance">
+            <div class="card h-100 border-0 shadow-sm blog-card">
+                <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1000&h=600&fit=crop" 
+                     class="card-img-top" alt="Savings Goals">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge bg-success">Finance</span>
+                    </div>
+                    <h5 class="card-title fw-bold mb-3">
+                        Setting and Achieving Group Savings Goals
+                    </h5>
+                    <p class="card-text text-muted">
+                        Learn effective strategies for setting realistic savings targets and motivating members to achieve them together.
+                    </p>
+                    <div class="d-flex align-items-center">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" 
+                             class="rounded-circle me-2" width="30" height="30" alt="Author">
+                        <small class="text-muted">David Brown</small>
+                        <small class="text-muted ms-auto">March 5, 2024</small>
+                    </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                    <a href="/blog/setting-savings-goals" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-arrow-right"></i> Read More
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post 5 -->
+        <div class="col-lg-4 col-md-6" data-category="management">
+            <div class="card h-100 border-0 shadow-sm blog-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000&h=600&fit=crop" 
+                     class="card-img-top" alt="Conflict Resolution">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge bg-primary">Management</span>
+                    </div>
+                    <h5 class="card-title fw-bold mb-3">
+                        Resolving Conflicts in Group Financial Decisions
+                    </h5>
+                    <p class="card-text text-muted">
+                        Practical approaches to handling disagreements and maintaining harmony when making important financial decisions as a group.
+                    </p>
+                    <div class="d-flex align-items-center">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face" 
+                             class="rounded-circle me-2" width="30" height="30" alt="Author">
+                        <small class="text-muted"></small>
+                        <small class="text-muted ms-auto">March 3, 2024</small>
+                    </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                    <a href="/blog/resolving-conflicts" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-arrow-right"></i> Read More
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post 6 -->
+        <div class="col-lg-4 col-md-6" data-category="tips">
+            <div class="card h-100 border-0 shadow-sm blog-card">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&h=600&fit=crop" 
+                     class="card-img-top" alt="Success Stories">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge bg-warning">Tips & Tricks</span>
+                    </div>
+                    <h5 class="card-title fw-bold mb-3">
+                        Success Stories: Groups That Transformed Their Communities
+                    </h5>
+                    <p class="card-text text-muted">
+                        Inspiring stories of groups that used Thee App to achieve remarkable financial goals and strengthened their communities.
+                    </p>
+                    <div class="d-flex align-items-center">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face" 
+                             class="rounded-circle me-2" width="30" height="30" alt="Author">
+                        <small class="text-muted">Jude Paschal</small>
+                        <small class="text-muted ms-auto">March 1, 2024</small>
+                    </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                    <a href="/blog/success-stories" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-arrow-right"></i> Read More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Newsletter Subscription -->
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-12">
+            <div class="card bg-gradient-primary text-white border-0 shadow">
+                <div class="card-body p-5 text-center">
+                    <h3 class="fw-bold mb-3">
+                        <i class="fas fa-envelope"></i> Stay Updated
+                    </h3>
+                    <p class="lead mb-4">
+                        Get the latest insights, tips, and success stories delivered to your inbox
+                    </p>
+                    <div class="row justify-content-center">
+                        <div class="col-md-6">
+                            <div class="input-group">
+                                <input type="email" class="form-control newsletter-email-input" placeholder="Enter your email address">
+                                <button class="btn btn-light newsletter-subscribe-btn" type="button">
+                                    <i class="fas fa-paper-plane"></i> Subscribe
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.blog-card {
+    transition: all 0.3s ease;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15) !important;
+}
+
+.blog-card img {
+    transition: all 0.3s ease;
+}
+
+.blog-card:hover img {
+    transform: scale(1.05);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.5rem 0.75rem;
+}
+
+/* Filter animation */
+.blog-card {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Stagger animations */
+.blog-card:nth-child(1) { animation-delay: 0.1s; }
+.blog-card:nth-child(2) { animation-delay: 0.2s; }
+.blog-card:nth-child(3) { animation-delay: 0.3s; }
+.blog-card:nth-child(4) { animation-delay: 0.4s; }
+.blog-card:nth-child(5) { animation-delay: 0.5s; }
+.blog-card:nth-child(6) { animation-delay: 0.6s; }
+</style>
+
+<script>
+// Filter functionality
+function filterPosts(category) {
+    const posts = document.querySelectorAll('.blog-card');
+    const buttons = document.querySelectorAll('.bg-gradient-primary button');
+    
+    // Update button styles
+    buttons.forEach(btn => {
+        btn.classList.remove('btn-light');
+        btn.classList.add('btn-outline-light');
+    });
+    
+    // Highlight active button
+    event.target.classList.remove('btn-outline-light');
+    event.target.classList.add('btn-light');
+    
+    // Filter posts
+    posts.forEach(post => {
+        if (category === 'all' || post.dataset.category === category) {
+            post.style.display = 'block';
+            post.style.animation = 'fadeInUp 0.6s ease-out';
+        } else {
+            post.style.display = 'none';
+        }
+    });
+}
+
+// Newsletter subscription functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const subscribeBtn = document.querySelector('.newsletter-subscribe-btn');
+    const emailInput = document.querySelector('.newsletter-email-input');
+    
+    if (subscribeBtn && emailInput) {
+        subscribeBtn.addEventListener('click', function() {
+            const email = emailInput.value.trim();
+            
+            // Basic email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email || !emailRegex.test(email)) {
+                showNotification('Please enter a valid email address.', 'error');
+                return;
+            }
+            
+            // Show loading state
+            const originalText = subscribeBtn.innerHTML;
+            subscribeBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Subscribing...';
+            subscribeBtn.disabled = true;
+            
+            // Make AJAX call to subscribe
+            fetch('/api/subscribe', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ email: email })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    showNotification(data.message, 'success');
+                    emailInput.value = '';
+                } else {
+                    showNotification(data.message, 'error');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                showNotification('An error occurred. Please try again.', 'error');
+            })
+            .finally(() => {
+                // Reset button state
+                subscribeBtn.innerHTML = originalText;
+                subscribeBtn.disabled = false;
+            });
+        });
+        
+        // Allow Enter key to submit
+        emailInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                subscribeBtn.click();
+            }
+        });
+    }
+});
+
+// Notification function
+function showNotification(message, type = 'info') {
+    // Remove existing notifications
+    const existingNotifications = document.querySelectorAll('.notification');
+    existingNotifications.forEach(notification => notification.remove());
+    
+    // Create notification element
+    const notification = document.createElement('div');
+    notification.className = `notification notification-${type}`;
+    notification.innerHTML = `
+        <div class="alert alert-${type === 'success' ? 'success' : type === 'error' ? 'danger' : 'info'} alert-dismissible fade show" role="alert">
+            <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : 'info-circle'}"></i>
+            ${message}
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    `;
+    
+    // Add styles
+    notification.style.cssText = `
+        position: fixed;
+        top: 100px;
+        right: 20px;
+        z-index: 9999;
+        max-width: 400px;
+        animation: slideInRight 0.3s ease-out;
+    `;
+    
+    // Add to page
+    document.body.appendChild(notification);
+    
+    // Auto remove after 5 seconds
+    setTimeout(() => {
+        if (notification.parentNode) {
+            notification.remove();
+        }
+    }, 5000);
+}
+
+// Add CSS for notification animation
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes slideInRight {
+        from {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+    
+    .notification {
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        border-radius: 8px;
+    }
+`;
+document.head.appendChild(style);
+</script>
+
+<%- include('partials/footer') %> 

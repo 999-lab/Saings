@@ -1,0 +1,399 @@
+<%- include('partials/header', {title: title + ' - Thee App Blog'}) %>
+
+<!-- Blog Post Header -->
+<div class="bg-gradient-primary text-white py-5 mb-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <div class="mb-3">
+                    <span class="badge bg-light text-primary me-2"><%= category %></span>
+                    <small class="text-white-50"><%= date %></small>
+                </div>
+                <h1 class="display-4 fw-bold mb-4"><%= title %></h1>
+                <div class="d-flex align-items-center justify-content-center">
+                    <img src="<%= authorImage %>" class="rounded-circle me-3" width="50" height="50" alt="<%= author %>">
+                    <div class="text-start">
+                        <h6 class="mb-0"><%= author %></h6>
+                        <small class="text-white-50"><%= authorRole %></small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Blog Post Content -->
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <!-- Featured Image -->
+            <div class="mb-5">
+                <img src="<%= image %>" class="img-fluid rounded shadow" alt="<%= title %>">
+            </div>
+
+            <!-- Article Content -->
+            <article class="blog-content">
+                <div class="lead mb-4">
+                    <p>In today's interconnected world, effective group management has become more important than ever. Whether you're managing a savings group, investment club, or community organization, the principles of successful group management remain the same.</p>
+                </div>
+
+                <h2 class="h3 mb-4">Understanding Group Dynamics</h2>
+                <p>Every group has its own unique dynamics, influenced by the personalities, goals, and communication styles of its members. Understanding these dynamics is crucial for effective management.</p>
+
+                <div class="card bg-light border-0 p-4 mb-4">
+                    <h4 class="h5 mb-3"><i class="fas fa-lightbulb text-warning"></i> Key Insight</h4>
+                    <p class="mb-0">Successful group management is not about controlling people, but about creating an environment where everyone can contribute their best while working toward common goals.</p>
+                </div>
+
+                <h2 class="h3 mb-4">Building Trust and Transparency</h2>
+                <p>Trust is the foundation of any successful group. Without it, even the most well-intentioned efforts can fail. Here are some strategies for building and maintaining trust:</p>
+
+                <ul class="mb-4">
+                    <li><strong>Open Communication:</strong> Encourage honest, respectful dialogue among all members</li>
+                    <li><strong>Transparency:</strong> Share information openly and make decisions visible to all</li>
+                    <li><strong>Accountability:</strong> Hold everyone, including leaders, accountable for their actions</li>
+                    <li><strong>Consistency:</strong> Apply rules and policies fairly to all members</li>
+                </ul>
+
+                <h2 class="h3 mb-4">Financial Management Best Practices</h2>
+                <p>When it comes to group finances, transparency and accountability are paramount. Here are some essential practices:</p>
+
+                <div class="row mb-4">
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title"><i class="fas fa-chart-line text-success"></i> Regular Reporting</h5>
+                                <p class="card-text">Provide monthly financial reports to all members, including income, expenses, and current balances.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title"><i class="fas fa-shield-alt text-primary"></i> Secure Storage</h5>
+                                <p class="card-text">Use secure, accessible platforms for storing financial records and transaction history.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="h3 mb-4">Technology Integration</h2>
+                <p>Modern technology can significantly enhance group management efficiency. Platforms like Thee App provide:</p>
+
+                <div class="table-responsive mb-4">
+                    <table class="table table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Feature</th>
+                                <th>Benefit</th>
+                                <th>Impact</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Digital Record Keeping</td>
+                                <td>Eliminates paper-based systems</td>
+                                <td>Reduces errors and improves accessibility</td>
+                            </tr>
+                            <tr>
+                                <td>Real-time Updates</td>
+                                <td>Instant information sharing</td>
+                                <td>Improves decision-making speed</td>
+                            </tr>
+                            <tr>
+                                <td>Automated Reporting</td>
+                                <td>Generates reports automatically</td>
+                                <td>Saves time and ensures consistency</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 class="h3 mb-4">Conflict Resolution Strategies</h2>
+                <p>Conflicts are inevitable in any group setting. The key is to address them constructively:</p>
+
+                <ol class="mb-4">
+                    <li><strong>Address Issues Early:</strong> Don't let problems fester</li>
+                    <li><strong>Listen Actively:</strong> Understand all perspectives before responding</li>
+                    <li><strong>Focus on Solutions:</strong> Work toward mutually beneficial outcomes</li>
+                    <li><strong>Document Agreements:</strong> Keep records of resolutions and commitments</li>
+                </ol>
+
+                <div class="alert alert-info border-0">
+                    <h5 class="alert-heading"><i class="fas fa-info-circle"></i> Pro Tip</h5>
+                    <p class="mb-0">Regular group meetings, even virtual ones, can help prevent conflicts by ensuring everyone stays informed and engaged.</p>
+                </div>
+
+                <h2 class="h3 mb-4">Measuring Success</h2>
+                <p>To ensure your group management efforts are effective, establish clear metrics for success:</p>
+
+                <div class="row mb-4">
+                    <div class="col-md-4 text-center">
+                        <div class="border rounded p-3">
+                            <i class="fas fa-users fa-2x text-primary mb-2"></i>
+                            <h5>Member Engagement</h5>
+                            <p class="text-muted">Track participation rates and member satisfaction</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="border rounded p-3">
+                            <i class="fas fa-chart-bar fa-2x text-success mb-2"></i>
+                            <h5>Financial Growth</h5>
+                            <p class="text-muted">Monitor savings growth and investment returns</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="border rounded p-3">
+                            <i class="fas fa-target fa-2x text-warning mb-2"></i>
+                            <h5>Goal Achievement</h5>
+                            <p class="text-muted">Measure progress toward group objectives</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="h3 mb-4">Conclusion</h2>
+                <p>Successful group management requires a combination of clear communication, trust-building, effective use of technology, and ongoing commitment to improvement. By implementing these strategies, you can create a thriving group that benefits all its members.</p>
+
+                <div class="card bg-primary text-white border-0 p-4">
+                    <h4 class="mb-3"><i class="fas fa-rocket"></i> Ready to Get Started?</h4>
+                    <p class="mb-3">Join thousands of groups already using Thee App to manage their communities effectively.</p>
+                    <a href="/members" class="btn btn-light">
+                        <i class="fas fa-arrow-right"></i> Start Managing Your Group
+                    </a>
+                </div>
+            </article>
+        </div>
+    </div>
+</div>
+
+<!-- Related Posts -->
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-12">
+            <h3 class="mb-4">Related Articles</h3>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                             class="card-img-top" alt="Financial Planning">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Finance</span>
+                            <h5 class="card-title">10 Essential Financial Planning Tips for Groups</h5>
+                            <p class="card-text text-muted">Learn how to create effective financial plans and set realistic goals.</p>
+                            <a href="/blog/financial-planning-tips" class="btn btn-outline-primary btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                             class="card-img-top" alt="Team Collaboration">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Management</span>
+                            <h5 class="card-title">Building Trust in Group Financial Management</h5>
+                            <p class="card-text text-muted">Discover key principles for building lasting trust among group members.</p>
+                            <a href="/blog/building-trust-group-management" class="btn btn-outline-primary btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1554224154-26032cdc0cbd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                             class="card-img-top" alt="Digital Tools">
+                        <div class="card-body">
+                            <span class="badge bg-warning mb-2">Tips & Tricks</span>
+                            <h5 class="card-title">Leveraging Technology for Better Group Management</h5>
+                            <p class="card-text text-muted">Explore how digital tools can streamline your group's operations.</p>
+                            <a href="/blog/technology-group-management" class="btn btn-outline-primary btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Newsletter Subscription -->
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-12">
+            <div class="card bg-gradient-primary text-white border-0 shadow">
+                <div class="card-body p-5 text-center">
+                    <h3 class="fw-bold mb-3">
+                        <i class="fas fa-envelope"></i> Stay Updated
+                    </h3>
+                    <p class="lead mb-4">
+                        Get more insights like this delivered to your inbox
+                    </p>
+                    <div class="row justify-content-center">
+                        <div class="col-md-6">
+                            <div class="input-group">
+                                <input type="email" class="form-control newsletter-email-input" placeholder="Enter your email address">
+                                <button class="btn btn-light newsletter-subscribe-btn" type="button">
+                                    <i class="fas fa-paper-plane"></i> Subscribe
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.blog-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.blog-content h2 {
+    color: var(--text-primary);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.blog-content p {
+    margin-bottom: 1.5rem;
+}
+
+.blog-content ul, .blog-content ol {
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+}
+
+.blog-content li {
+    margin-bottom: 0.5rem;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.5rem 0.75rem;
+}
+</style>
+
+<script>
+// Newsletter subscription functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const subscribeBtn = document.querySelector('.newsletter-subscribe-btn');
+    const emailInput = document.querySelector('.newsletter-email-input');
+    
+    if (subscribeBtn && emailInput) {
+        subscribeBtn.addEventListener('click', function() {
+            const email = emailInput.value.trim();
+            
+            // Basic email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email || !emailRegex.test(email)) {
+                showNotification('Please enter a valid email address.', 'error');
+                return;
+            }
+            
+            // Show loading state
+            const originalText = subscribeBtn.innerHTML;
+            subscribeBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Subscribing...';
+            subscribeBtn.disabled = true;
+            
+            // Make AJAX call to subscribe
+            fetch('/api/subscribe', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ email: email })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    showNotification(data.message, 'success');
+                    emailInput.value = '';
+                } else {
+                    showNotification(data.message, 'error');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                showNotification('An error occurred. Please try again.', 'error');
+            })
+            .finally(() => {
+                // Reset button state
+                subscribeBtn.innerHTML = originalText;
+                subscribeBtn.disabled = false;
+            });
+        });
+        
+        // Allow Enter key to submit
+        emailInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                subscribeBtn.click();
+            }
+        });
+    }
+});
+
+// Notification function
+function showNotification(message, type = 'info') {
+    // Remove existing notifications
+    const existingNotifications = document.querySelectorAll('.notification');
+    existingNotifications.forEach(notification => notification.remove());
+    
+    // Create notification element
+    const notification = document.createElement('div');
+    notification.className = `notification notification-${type}`;
+    notification.innerHTML = `
+        <div class="alert alert-${type === 'success' ? 'success' : type === 'error' ? 'danger' : 'info'} alert-dismissible fade show" role="alert">
+            <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : 'info-circle'}"></i>
+            ${message}
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    `;
+    
+    // Add styles
+    notification.style.cssText = `
+        position: fixed;
+        top: 100px;
+        right: 20px;
+        z-index: 9999;
+        max-width: 400px;
+        animation: slideInRight 0.3s ease-out;
+    `;
+    
+    // Add to page
+    document.body.appendChild(notification);
+    
+    // Auto remove after 5 seconds
+    setTimeout(() => {
+        if (notification.parentNode) {
+            notification.remove();
+        }
+    }, 5000);
+}
+
+// Add CSS for notification animation
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes slideInRight {
+        from {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+    
+    .notification {
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        border-radius: 8px;
+    }
+`;
+document.head.appendChild(style);
+</script>
+
+<%- include('partials/footer') %> 
